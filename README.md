@@ -1,43 +1,30 @@
-# ג'וני טקסי - Johnny TaxiDriver
+# Johnny Taxi (ג׳וני טקסי)
 
-אתר תדמית לחברת מוניות, שנבנה כפרויקט אישי במסגרת לימודי ניהול מערכות מידע.
-האתר כולל עמוד נחיתה מלא בעברית (RTL) עם טופס הזמנת נסיעה, אזורי שירות, המלצות לקוחות ופרטי יצירת קשר, ותומך במעבר בין שפות.
+Website for Johnny Taxi, a wheelchair-accessible taxi service in Haifa and northern Israel, including trips to and from Ben Gurion Airport.
 
-## טכנולוגיות
+**Live site:** https://johnny-taxidriver.vercel.app/
 
-- React 18 + TypeScript
-- Vite
-- Tailwind CSS
-- i18next (תמיכה רב-לשונית)
-- lucide-react (אייקונים)
+## Features
 
-## מבנה הפרויקט
+- One-page site in Hebrew, English and Arabic, with a language switcher in the header.
+- Real photos and a scroll-driven video section ("בדרך אליכם") built from four real clips, with a static version for reduced-motion settings and a play-button fallback if a clip cannot load.
+- Ride-request form with pickup, destination, date, time, passengers and a required wheelchair-access question. Sending it opens WhatsApp with the request filled in, and the form notes that a request is not yet a confirmed ride.
+- Call and WhatsApp buttons throughout the page, plus a quick-action bar on phones.
+- Sections for services, service areas and contact details.
+- No backend: the site does not store customer details.
 
-הקומפוננטות המרכזיות נמצאות בתיקייה `src/components` וכוללות בין השאר:
+## Built with
 
-- `Header` - סרגל ניווט עליון
-- `Hero` - כותרת ראשית ופנייה ללקוח
-- `Features` - יתרונות השירות
-- `ServiceAreas` - אזורי שירות
-- `Testimonials` - המלצות לקוחות
-- `BookingForm` - טופס הזמנת נסיעה
-- `EmergencyCallout` - קריאה לפעולה מהירה
-- `Contact` - פרטי יצירת קשר
-- `Footer` - פוטר האתר
-- `LanguageSwitcher` - החלפת שפת התצוגה
+React 18, TypeScript, Vite, Tailwind CSS, i18next with react-i18next, and lucide-react icons. Hosted on Vercel, which deploys the `main` branch.
 
-## הרצה מקומית
+## Run locally
 
 ```bash
 npm install
-npm run dev
+npm run dev      # development server
+npm run build    # production build in dist/
 ```
 
-לאחר ההרצה האתר יהיה זמין בכתובת שתוצג בטרמינל (בדרך כלל http://localhost:5173).
+## About the project
 
-## בנייה לפרודקשן
-
-```bash
-npm run build
-npm run preview
-```
+Personal project by Abudy Hamawy. Built with AI-assisted development tools, mainly Claude: I set the direction, made the decisions and reviewed the results.
