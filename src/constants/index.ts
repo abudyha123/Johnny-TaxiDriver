@@ -58,36 +58,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   { id: 6, name: 'Tiberias', description: 'Serving Tiberias and communities around the Sea of Galilee.' }
 ];
 
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    id: 1,
-    name: 'David Cohen',
-    content: 'The accessible taxi service has been a lifesaver for my mother. The driver is always punctual and extremely helpful with her wheelchair.',
-    location: 'Haifa',
-    rating: 5
-  },
-  {
-    id: 2,
-    name: 'Sarah Levy',
-    content: 'I rely on this service for all my medical appointments. The vehicle is clean, comfortable, and the ramp makes boarding so much easier.',
-    location: 'Krayot',
-    rating: 5
-  },
-  {
-    id: 3,
-    name: 'Mohammed Amir',
-    content: 'Excellent service that has made traveling much more accessible for my family. Highly recommended for anyone with mobility needs.',
-    location: 'Nahariya',
-    rating: 4
-  },
-  {
-    id: 4,
-    name: 'Rachel Goldstein',
-    content: 'The emergency service is remarkable. When I needed urgent transport for my grandfather, they arrived within 15 minutes.',
-    location: 'Tiberias',
-    rating: 5
-  }
-];
+// Real customer reviews only. The Testimonials section is not rendered (see App.tsx) until there are some.
+export const TESTIMONIALS: Testimonial[] = [];
 
 export const ICON_COMPONENTS = {
   Accessibility,
