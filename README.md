@@ -1,5 +1,7 @@
 # Johnny Taxi Driver
 
+A portfolio project by **Abudy Hamawy**
+
 The website of **Johnny Taxi (ג׳וני טקסי)**, a wheelchair-accessible taxi service in Haifa and northern Israel that also runs trips to and from Ben Gurion Airport. It is a live business site in Hebrew, English and Arabic. Visitors can call, send a WhatsApp message or request a ride, on a phone or a computer.
 
 **Live site:** https://johnny-taxidriver.vercel.app/
@@ -129,3 +131,9 @@ npm run preview   # serve the production build locally
 ## About this project
 
 Built by Abudy Hamawy for Johnny Taxi, with AI-assisted development tools, mainly Claude. I defined what the site needed to do, supplied the real photos and videos, chose the design and the WhatsApp booking approach, reviewed changes on Vercel previews and decided what went live.
+
+## Author
+
+**Abudy Hamawy**, BSc Information Systems student
+
+[GitHub](https://github.com/abudyha123) | [LinkedIn](https://www.linkedin.com/in/abudy-hamawy-777283300/)
