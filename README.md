@@ -8,7 +8,7 @@ The website of **Johnny Taxi (ג׳וני טקסי)**, a wheelchair-accessible ta
 
 ## The business need
 
-Many of Johnny Taxi's passengers use wheelchairs. Before they book, they and their families want to see that the vehicle really is accessible. Johnny needs the details of each trip before he can confirm it: pickup, destination, date, time, number of passengers and whether a wheelchair is coming.
+Johnny Taxi carries regular passengers and passengers who use wheelchairs. Before booking, a wheelchair user or their family wants to see that the vehicle really is accessible. Johnny needs the details of each trip before he can confirm it: pickup, destination, date, time, number of passengers and whether a wheelchair is coming.
 
 The site had to:
 
